@@ -1,3 +1,1 @@
-# Background
-
-It’s Kevin Bacon is a data visualization app based off of the features created at Oracle of Bacon. This app will allow you to search for any actor/actress and find their connection to Kevin Bacon(Bacon Number).
+It’s Kevin Bacon is a data visualization app based off of the features created at Oracle of Bacon. This is a fun way to search for actors/actresses and how they connect back to Kevin Bacon! My focus for this project will be on the visualization aspect of these searches and making an interactive project so users can gather information about each actor/movie when a search is made. Another fun game to play is to try and get the highest possible Bacon number. 
